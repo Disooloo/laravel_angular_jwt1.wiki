@@ -15,13 +15,15 @@ DB_PASSWORD=
 > Laravel изначально создает 4 миграции `database/migrations` <br> 1 фабрику для user `database/factories` <br> 1 модель User `app/Models/User.php`
 4. Создание миграции. `php artisan make:model Post -m`
 > Обычное создание миграции  `php artisan make:migration create_flights_table` <br>
-> Тут важно прописать Create_Название_table
-> Создание модели и сразу миграцию `php artisan make:model Post -m` <br>
+> Тут важно прописать Create_Название_table <br>
+> Лучший вариант создание модели с миграцией `php artisan make:model Post -m` <br>
 > Тут Создаем модель с флагом м. Можно использовать несколько флагов одновременно <br>
 >  -м миграция <br> -f фабрика
+> Выглядеть будет так `php artisan make:model Post -mf`
+> Почтить по фабрикам можно <a href="https://habr.com/ru/post/645055/"> тут </a>
 
 ```
-В консоль должно написать. 
+В консоль должно написать. `При условии, что создали модель с миграцией`
 
 Model created successfully.
 Created Migration: 2022_03_17_202405_create_posts_table
