@@ -1,4 +1,4 @@
-# Laravel работа с моделями и миграцией
+
 <hr>
 
 1. Инициализация проекта `Laravel new nameProject` если Laravel не установлен глобально пиши `composer create-project laravel/laravel nameProject`
